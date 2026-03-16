@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Victoz Agency</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <div class="logo"><strong>Victoz.</strong></div>
+        <div class="menu-wrapper">
+            <button class="menu-btn" id="menu-btn">&#8942;</button>
+            <nav class="dropdown-menu" id="dropdown-menu">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="#projects">Our Projects</a>
+                <a href="#blogs">Blogs</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <h1>Our Services</h1>
+        <p>Premium solutions tailored to scale your brand.</p>
+    </section>
+
+    <section class="services-page-grid">
+        <div class="service-detail-card">
+            <div class="service-icon">🤖</div>
+            <h2>AI Automation Bots</h2>
+            <p>Custom-trained AI agents that handle customer support and capture leads 24/7.</p>
+            <p class="price">Starting at $499/mo</p>
+            <div class="service-actions">
+                <button class="btn-primary buy-btn" data-service="AI Automation Bots">Book Now</button>
+                <a href="service-details.html" class="btn-outline">Learn More</a>
+            </div>
+        </div>
+
+        <div class="service-detail-card">
+            <div class="service-icon">💻</div>
+            <h2>Full Web Development</h2>
+            <p>High-performance, responsive websites built from scratch to match your vision.</p>
+            <p class="price">Starting at $1,500</p>
+            <div class="service-actions">
+                <button class="btn-primary buy-btn" data-service="Full Web Development">Book Now</button>
+                <a href="service-details.html" class="btn-outline">Learn More</a>
+            </div>
+        </div>
+
+        <div class="service-detail-card">
+            <div class="service-icon">🚀</div>
+            <h2>High-Converting Landing Pages</h2>
+            <p>Single-page funnels optimized purely for driving sales and capturing data.</p>
+            <p class="price">Starting at $799</p>
+            <div class="service-actions">
+                <button class="btn-primary buy-btn" data-service="Landing Pages">Book Now</button>
+                <a href="service-details.html" class="btn-outline">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <div id="booking-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 id="modal-service-title">Book Service</h2>
+            <p>Fill out the details below to start your project.</p>
+            
+            <form id="booking-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Tell us about your project requirements..." rows="4" required></textarea>
+                <button type="submit" class="btn-primary" style="width: 100%;">Submit Inquiry</button>
+            </form>
+            <div id="booking-status" style="margin-top: 15px; text-align: center; font-weight: bold;"></div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Victoz Agency. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

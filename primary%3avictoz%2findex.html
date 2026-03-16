@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Victoz | AI Agency</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="nav-logo"><img src="logo1.jpg" alt="Victoz"></a>
+    <div class="nav-links">
+     
+      <div class="dropdown" id="menu-dropdown">
+        <button class="three-dots" id="menu-btn">⋮</button>
+        <div class="dropdown-content">
+          <a href="index.html#services">🚀 Our Services</a>
+            <a href="about.html" class="nav-btn">About Us</a>
+      <a href="products.html" class="nav-btn">Products</a>
+      <a href="contact.html" class="nav-btn">Contact</a>
+          <a href="index.html#gallery-section">✨ 3D Gallery</a>
+          <a href="index.html#newsletter">📬 Subscribe</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="container" style="text-align: center; min-height: 60vh; display: flex; flex-direction: column; justify-content: center; align-items: center;">
+    <h1 class="gradient-text">The Future is Glowing</h1>
+    <p style="color: var(--text-muted); font-size: 1.2rem; max-width: 600px; margin-bottom: 2rem;">Next-generation solutions engineered for the future.</p>
+    <a href="products.html" class="btn-primary">Explore Products</a>
+  </header>
+
+  <section id="services" class="container">
+    <h2>Our Services</h2>
+    <div class="grid-3">
+      <div class="glow-card"><h3 class="gradient-text">AI Bots</h3><p>Intelligent 24/7 customer support.</p></div>
+      <div class="glow-card"><h3 class="gradient-text">Landing pages</h3><p>Which helps you to grow your bussiness</p></div>
+      <div class="glow-card"><h3 class="gradient-text">Marketing</h3><p>Automated scalable campaigns. You can increse you likes and comments on your social midea posts</p></div>
+    </div>
+  </section>
+
+  <section class="container">
+    <h2>Latest Solutions</h2>
+    <div id="recent-products" class="grid-3"></div>
+  </section>
+
+  <section id="gallery-section" class="container">
+    <h2>3D Innovation Gallery</h2>
+    <div class="gallery-wrap"><div id="gallery-slider"></div></div>
+  </section>
+
+  <section id="newsletter" class="container" style="text-align: center;">
+    <div class="glow-card" style="max-width: 600px; margin: auto;">
+      <h2 class="gradient-text" style="margin-top:0;">Join Victoz</h2>
+      <p style="margin-bottom: 1rem;">Subscribe for AI news and exclusive updates.</p>
+      <form id="sub-form" style="display: flex; gap: 10px;">
+        <input type="email" id="sub-email" placeholder="Enter your email" required style="margin: 0;">
+        <button type="submit" class="btn-primary">Subscribe</button>
+      </form>
+      <p id="sub-msg" style="color: var(--cyan); margin-top: 10px; display: none;">Subscribed Successfully!</p>
+    </div>
+  </section>
+
+  <div class="modal-overlay" id="gallery-modal">
+    <div class="modal-content">
+      <span class="modal-close" id="close-modal">&times;</span>
+      <img id="modal-img" src="" alt="">
+      <h2 id="modal-title" class="gradient-text"></h2>
+      <p id="modal-desc"></p>
+    </div>
+  </div>
+<footer class="main-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3 class="gradient-text">Victoz</h3>
+        <p>Next-generation AI solutions, web UI, and marketing automation engineered for the future.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4 style="color: var(--cyan);">Quick Links</h4>
+        <a href="index.html">🏠 Home</a>
+        <a href="about.html">👥 About Us</a>
+        <a href="products.html">📦 Products</a>
+        <a href="contact.html">✉️ Contact</a>
+      </div>
+
+      <div class="footer-col">
+        <h4 style="color: var(--pink);">Follow Us</h4>
+        <div class="social-links">
+          <a href="#" target="_blank">📸 Instagram</a>
+          <a href="#" target="_blank">📘 Facebook</a>
+          <a href="#" target="_blank">▶️ YouTube</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Victoz AI Agency. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

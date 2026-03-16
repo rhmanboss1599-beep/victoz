@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Victoz Controller</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body style="background: var(--bg-element);">
+  <nav style="justify-content: center;"><h2 class="gradient-text" style="margin:0;">Dashboard Analytics</h2></nav>
+
+  <div class="container">
+    <div class="grid-3" style="margin-bottom: 3rem;">
+      <div class="stat-box"><h3 id="stat-prod">0</h3><p>Active Products</p></div>
+      <div class="stat-box"><h3 id="stat-gal">0</h3><p>Gallery Assets</p></div>
+      <div class="stat-box"><h3 id="stat-leads">0</h3><p>Total Leads</p></div>
+    </div>
+
+    <div class="grid-2" style="margin-bottom: 3rem;">
+      <div class="glow-card">
+        <h3 id="g-form-title">Manual Upload: Gallery</h3>
+        <form id="gallery-form">
+          <input type="hidden" id="g-edit-index" value="-1">
+          <input type="file" id="g-file" accept="image/*">
+          <input type="hidden" id="g-existing-img">
+          <input type="text" id="g-name" placeholder="Gallery Title" required>
+          <textarea id="g-desc" placeholder="Image Description" rows="2" required></textarea>
+          <button type="submit" id="g-submit-btn" class="btn-primary">Save Asset</button>
+        </form>
+        <div style="overflow-x:auto; margin-top:2rem;">
+          <table><thead><tr><th>Img</th><th>Title</th><th>Action</th></tr></thead><tbody id="g-table-body"></tbody></table>
+        </div>
+      </div>
+
+      <div class="glow-card">
+        <h3 id="p-form-title">Manual Upload: Product</h3>
+        <form id="product-form">
+          <input type="hidden" id="p-edit-index" value="-1">
+          <input type="file" id="p-file" accept="image/*">
+          <input type="hidden" id="p-existing-img">
+          <input type="text" id="p-name" placeholder="Product Name" required>
+          <textarea id="p-desc" placeholder="Description" rows="2" required></textarea>
+          
+          <input type="url" id="p-link" placeholder="Checkout Link (e.g., Stripe, PayPal)" required>
+          
+          <div style="display:flex; gap:10px;">
+            <input type="number" id="p-price" placeholder="Price" required>
+            <select id="p-currency">
+              <option value="$">USD ($)</option>
+              <option value="€">EUR (€)</option>
+              <option value="£">GBP (£)</option>
+              <option value="Rs ">PKR (Rs)</option>
+              <option value="₹">INR (₹)</option>
+              <option value="¥">JPY (¥)</option>
+              <option value="A$">AUD (A$)</option>
+              <option value="C$">CAD (C$)</option>
+            </select>
+          </div>
+          <button type="submit" id="p-submit-btn" class="btn-primary" style="background:var(--pink);">Save Product</button>
+        </form>
+        <div style="overflow-x:auto; margin-top:2rem;">
+          <table><thead><tr><th>Img</th><th>Details</th><th>Action</th></tr></thead><tbody id="p-table-body"></tbody></table>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="glow-card">
+        <h3>Subscribers</h3>
+        <div style="overflow-x:auto;"><table><thead><tr><th>Email</th><th>Date</th></tr></thead><tbody id="sub-table-body"></tbody></table></div>
+      </div>
+      <div class="glow-card">
+        <h3>Inbox Messages</h3>
+        <div style="overflow-x:auto;"><table><thead><tr><th>Name/Email</th><th>Message</th></tr></thead><tbody id="msg-table-body"></tbody></table></div>
+      </div>
+    </div>
+  </div>
+  <footer class="main-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3 class="gradient-text">Victoz</h3>
+        <p>Next-generation AI solutions, web UI, and marketing automation engineered for the future.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4 style="color: var(--cyan);">Quick Links</h4>
+        <a href="index.html">🏠 Home</a>
+        <a href="about.html">👥 About Us</a>
+        <a href="products.html">📦 Products</a>
+        <a href="contact.html">✉️ Contact</a>
+      </div>
+
+      <div class="footer-col">
+        <h4 style="color: var(--pink);">Follow Us</h4>
+        <div class="social-links">
+          <a href="#" target="_blank">📸 Instagram</a>
+          <a href="#" target="_blank">📘 Facebook</a>
+          <a href="#" target="_blank">▶️ YouTube</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Victoz AI Agency. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="admin.js"></script>
+</body>
+</html>
